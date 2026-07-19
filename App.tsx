@@ -72,7 +72,7 @@ function App() {
 
     const script = document.createElement('script');
     script.id = SCRIPT_ID;
-    script.src = `https://maps.googleapis.com/maps/api/js?key=AIzaSyBdf3qEHerho4yhseDl3vf-06ZHUcub-rI&loading=async&v=weekly&libraries=places`;
+    script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&loading=async&v=weekly&libraries=places`;
     script.async = true;
     script.defer = true;
     script.onerror = () => setScriptError("Google Maps failed to load.");
